@@ -1,5 +1,5 @@
 #!/bin/bash
-directori = /etc/home
+
 if [[ $# -ne 1 ]]; then
     echo "Error: Cal indicar un directori."
     exit 1
