@@ -24,3 +24,4 @@ else
     echo "Usuari creat correctament: $1"
     exit 0
 fi
+
